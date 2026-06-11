@@ -20,4 +20,8 @@ FraudShield is a high-performance, AI-driven fraud monitoring and transaction an
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **Charts**: [Recharts](https://recharts.org/)
 
+## 🔗 Repository
+
+Find the source code on GitHub: [Valentina14142000/FraudShield](https://github.com/Valentina14142000/FraudShield)
+
 Created by Valentina Kiyungi.
