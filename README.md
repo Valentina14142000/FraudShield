@@ -20,27 +20,4 @@ FraudShield is a high-performance, AI-driven fraud monitoring and transaction an
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **Charts**: [Recharts](https://recharts.org/)
 
-## 📂 Project Structure
-
-- `src/app`: Next.js App Router pages and layouts.
-- `src/components`: Reusable UI components (ShadCN and custom dashboard elements).
-- `src/ai`: Genkit flow definitions and AI configurations.
-- `src/hooks`: Custom React hooks for mobile detection and toast notifications.
-
-## 🚦 Getting Started
-
-1.  **Clone the repository**
-2.  **Install dependencies**:
-    ```bash
-    npm install
-    ```
-3.  **Set up environment variables**: Ensure you have your Google AI / Gemini API keys configured.
-4.  **Run the development server**:
-    ```bash
-    npm run dev
-    ```
-5.  **Open the dashboard**: Navigate to `http://localhost:9002` (or your configured port).
-
-## 🛡️ Security
-
-FraudShield is built with security first. All transaction data is monitored against established patterns of fraud, including Account Takeover (ATO), Velocity Attacks, and BIN attacks.
+Created by Valentina Kiyungi.
