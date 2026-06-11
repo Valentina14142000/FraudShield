@@ -63,7 +63,7 @@ export function RecentAlerts() {
                 </AvatarFallback>
               </Avatar>
               <div className="flex-1 space-y-1">
-                <p className="text-sm font-medium leading-none flex items-center gap-2">
+                <div className="text-sm font-medium leading-none flex items-center gap-2">
                   {alert.user}
                   <Badge 
                     variant="outline" 
@@ -77,7 +77,7 @@ export function RecentAlerts() {
                   >
                     {alert.risk}
                   </Badge>
-                </p>
+                </div>
                 <p className="text-xs text-muted-foreground">
                   {alert.reason} • <span className="font-semibold text-foreground">{alert.amount}</span>
                 </p>
